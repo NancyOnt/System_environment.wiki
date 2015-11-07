@@ -10,7 +10,7 @@ Green symbol $ (\[\e[1;32m\]\$)
 Black text (\[\e[1;30m\])
 start coloring: \[\e[color\], end coloring: \[\e[m\]
 
-To keep for all the new open terminals, edit /etc/bashrc and /.profile file
+To keep for all the new open terminals, edit /etc/bashrc and /Users/NancyOnt/.profile file
 
 \# Custom terminal enviromental
 
